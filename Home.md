@@ -1,4 +1,9 @@
-Welcome to the BorovayaAirfield2 wiki!
+# Borovaya Airfield 
+This is an amateur airfield near Minsk Belarus. They have an excellent collection of soviet fighter jets, helicopters, transport and passenger planes. They even have a bastard aircraft with a oval-shaped wing. If you come to Minsk, make sure you visit this place. On good days they also have an aerobatic show with trainer planes. As your stomach will definitely get hungry, you should go to their restaurant and eat some typical Belarussian soup/meal and drink a beer.
+
+
+
+
 
 ![](https://github.com/FrankGerlach/BorovayaAirfield2/blob/master/IMG_20160821_150952.jpg)
 
