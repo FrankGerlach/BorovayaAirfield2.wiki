@@ -13,8 +13,6 @@ Welcome to the BorovayaAirfield2 wiki!
 ![](https://github.com/FrankGerlach/BorovayaAirfield2/blob/master/IMG_20160821_152210.jpg)
 ![](https://github.com/FrankGerlach/BorovayaAirfield2/blob/master/IMG_20160821_152212.jpg)
 ![](https://github.com/FrankGerlach/BorovayaAirfield2/blob/master/IMG_20160821_152241.jpg)
-![](https://github.com/FrankGerlach/BorovayaAirfield2/blob/master/IMG_20160821_152242.jpg)
-![](https://github.com/FrankGerlach/BorovayaAirfield2/blob/master/IMG_20160821_152243.jpg)
 ![](https://github.com/FrankGerlach/BorovayaAirfield2/blob/master/IMG_20160821_152455.jpg)
 ![](https://github.com/FrankGerlach/BorovayaAirfield2/blob/master/IMG_20160821_152457.jpg)
 ![](https://github.com/FrankGerlach/BorovayaAirfield2/blob/master/IMG_20160821_152500.jpg)
